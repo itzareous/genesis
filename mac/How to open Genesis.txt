@@ -1,0 +1,34 @@
+How to open Genesis (a test build for friends)
+
+This copy of Genesis isn't from the App Store and isn't notarized by Apple yet, so macOS stops it the first time.
+It needs an Apple-silicon Mac (M1 or later) on macOS 26 or later.
+
+1. Drag Genesis into the Applications folder (on the right in this window).
+   It has to run from Applications: opened from here or from Downloads, it asks you to move it.
+
+2. Open Genesis from Applications (double-click it). macOS says it can't check it for malware.
+   Click Done (not Move to Trash).
+
+3. Open System Settings → Privacy & Security, scroll down to Security, and next to
+   "Genesis was blocked to protect your Mac", click Open Anyway. Enter your password if asked,
+   then click Open Anyway once more.
+
+4. Genesis starts and opens its setup. You only do steps 2 and 3 once.
+
+In setup:
+- Claude: Genesis thinks with Claude through your own Claude Console account (console.anthropic.com).
+  Before setup, sign up there if you haven't, and add some credit (Settings → Billing): you pay
+  Anthropic directly for what Genesis uses. A Claude Pro or Max subscription isn't used here.
+  In setup, click Sign in with Claude: your browser opens, you sign in to the Console and click
+  Authorize, and the Claude line gets a tick. If the page shows a code instead, copy it and paste it
+  into the box under the Claude line in setup.
+- Set up everything does the Claude sign-in last, after it starts the downloads (about 2 GB in total: the natural voice and speech models)
+  and asks for each permission in turn: Microphone, Speech Recognition, Screen Recording and Accessibility.
+  Screen Recording and Accessibility are switched on in System Settings; Genesis shows a tick as each one goes on.
+- Telegram (to talk to it from your phone) and the crew's web browser are optional.
+
+After an update (a new copy of this disk image), macOS may ask for some permissions again. If the
+Keychain asks whether Genesis can use its Claude sign-in, click Always Allow.
+
+If something goes wrong, send the file ~/Library/Application Support/Genesis/data/engine.log
+(in Finder: Go → Go to Folder…, paste that path).

@@ -1,0 +1,78 @@
+{
+  "bootSequence": true,
+  "briefing": {
+    "time": "08:00"
+  },
+  "crew": {
+    "permissions": {
+      "apps": "allow",
+      "book": "ask",
+      "delete": "ask",
+      "drafts": "allow",
+      "files": "allow",
+      "pay": "ask",
+      "send": "ask"
+    },
+    "projectsFolder": "~/Genesis Projects"
+  },
+  "dictation": {
+    "enabled": true,
+    "key": "control",
+    "words": []
+  },
+  "effort": "low",
+  "figma": {
+    "method": "hands"
+  },
+  "images": {
+    "keepDays": 7
+  },
+  "inbox": {
+    "everyMinutes": 30,
+    "hours": [
+      7,
+      23
+    ],
+    "model": "claude-haiku-5-5"
+  },
+  "model": "claude-opus-5-5",
+  "name": "Genesis",
+  "owner": "",
+  "review": {
+    "day": "Sunday",
+    "time": "18:00"
+  },
+  "timezone": "",
+  "voice": {
+    "echoCancellation": true,
+    "followUpSeconds": 8,
+    "language": "en",
+    "locale": "en_GB",
+    "micDevice": "default",
+    "rate": 185,
+    "speak": "Samantha",
+    "tts": {
+      "engine": "kokoro",
+      "model": "mlx-community/Kokoro-82M-bf16",
+      "port": 8179,
+      "speed": 1.05,
+      "voice": "bf_emma"
+    },
+    "wakeWords": [
+      "genesis",
+      "jenesis",
+      "genesys",
+      "genisis",
+      "jennesis",
+      "genises"
+    ],
+    "whisperModel": "models/ggml-small.en-q5_1.bin",
+    "whisperPort": 8178
+  },
+  "watch": {
+    "everyMinutes": 10,
+    "github": false,
+    "servers": [],
+    "sites": []
+  }
+}

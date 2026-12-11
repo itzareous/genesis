@@ -1,0 +1,12 @@
+node_modules/
+data/
+models/
+local/
+genesis.config.json
+.env
+*.log
+build/
+mac/.build/
+.claude/settings.local.json
+tts/.venv/
+tts/samples/
